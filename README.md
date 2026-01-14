@@ -1,0 +1,1 @@
+**This project is just for me to learn vue.js and build complete web app from scratch**
