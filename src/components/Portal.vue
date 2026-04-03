@@ -1,13 +1,29 @@
-<script setup> 
+<script setup>
+    import { onMounted, onUnmounted } from 'vue';
+
     const props = defineProps({
         handleCloseModal: Function
+    })
+
+    function onKeydown(e) {
+        if (e.key === 'Escape') {
+            props.handleCloseModal()
+        }
+    }
+
+    onMounted(() => {
+        document.addEventListener('keydown', onKeydown)
+    })
+
+    onUnmounted(() => {
+        document.removeEventListener('keydown', onKeydown)
     })
  </script>
 
 <!-- template is essentially our content -->
 <template>
     <Teleport to="#portal">
-        <div class="portal-container">
+        <div class="portal-container" role="dialog" aria-modal="true">
             <div role="button" tabindex="0" @click="props.handleCloseModal" class="portal-underlay"></div>
             <div class="portal-content">
                 <slot/>

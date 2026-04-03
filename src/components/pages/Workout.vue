@@ -181,7 +181,7 @@ style to make our apps beautiful -->
         text-transform: capitalize;
     }
     .exercise-description button i{
-        padding-left: 0.5 rem;
+        padding-left: 0.5rem;
     }
 
 </style>

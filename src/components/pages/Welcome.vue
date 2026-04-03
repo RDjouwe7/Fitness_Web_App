@@ -53,12 +53,12 @@ style to make our apps beautiful -->
 
     @media (min-width: 640px){
         #welcome{
-            gap: 2 rem; 
+            gap: 2rem;
             padding: 1rem 0;
         }
 
         .benefits {
-            gap:1 rem
+            gap: 1rem;
         }
     }
 </style>
