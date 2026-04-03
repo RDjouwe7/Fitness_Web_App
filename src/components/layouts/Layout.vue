@@ -34,10 +34,9 @@ style to make our apps beautiful -->
     footer{
         display: flex;
         flex-direction: column;
-        gap: 0.5 rem; 
+        gap: 0.5rem;
         align-items: center;
-        padding: 2 rem 0;
-        padding: 3 rem;
+        padding: 3rem;
     }
 
     footer a{
